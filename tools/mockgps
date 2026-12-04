@@ -39,7 +39,20 @@ def call(serial, action, extras=(), tail=""):
     parts = ["am", "start-foreground-service", "-n", SERVICE, "-a", f"{PKG}.{action}", *extras]
     code, out = shell(serial, " ".join(shlex.quote(p) for p in parts) + tail)
     if code or "Error" in out or "Exception" in out:
+        if "no service started" in out and bg_restricted(serial):
+            sys.exit(
+                "Lỗi: Android chặn khởi động MockGPS từ nền vì pin của app đang đặt là \"Bị hạn chế\"\n"
+                "(hoặc máy đã cho app vào chế độ ngủ). Khi bị hạn chế, việc giả lập cũng sẽ dừng khoảng\n"
+                "1 phút sau khi rời app hay khóa màn hình. Cách sửa: chạy `mockgps setup`, hoặc vào\n"
+                "Cài đặt → Ứng dụng → MockGPS → Pin → Không hạn chế."
+            )
         sys.exit(f"Lỗi: {out}")
+
+
+def bg_restricted(serial):
+    """True when battery usage for the app is Restricted (RUN_ANY_IN_BACKGROUND denied)."""
+    _, out = shell(serial, f"cmd appops get {PKG} RUN_ANY_IN_BACKGROUND")
+    return "RUN_ANY_IN_BACKGROUND: ignore" in out or "RUN_ANY_IN_BACKGROUND: deny" in out
 
 
 def extra(key, value):
@@ -97,6 +110,7 @@ def cmd_setup(serial):
         f"pm grant {PKG} android.permission.ACCESS_COARSE_LOCATION",
         f"pm grant {PKG} android.permission.POST_NOTIFICATIONS",
         f"appops set {PKG} SYSTEM_ALERT_WINDOW allow",
+        f"cmd appops set {PKG} RUN_ANY_IN_BACKGROUND allow",  # lift "Restricted" battery usage
     ]
     for s in steps:
         code, out = shell(serial, s)
@@ -106,6 +120,8 @@ def cmd_setup(serial):
 def cmd_status(serial):
     _, out = shell(serial, f"dumpsys activity services {PKG}/.MockService")
     print("Dịch vụ:", "đang chạy" if "ServiceRecord" in out else "không chạy")
+    if bg_restricted(serial):
+        print("Cảnh báo: pin của MockGPS đang \"Bị hạn chế\", giả lập sẽ dừng khoảng 1 phút sau khi rời app. Sửa: mockgps setup")
     _, out = shell(serial, "dumpsys location")
     for line in out.splitlines():
         s = line.strip()

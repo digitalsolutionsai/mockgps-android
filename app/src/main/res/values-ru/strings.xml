@@ -27,6 +27,9 @@
     <string name="notif_route_text">%1$s · %2$s / %3$s</string>
     <string name="notif_action_joystick">Джойстик</string>
     <string name="notif_action_hide_joystick">Скрыть джойстик</string>
+    <string name="notif_alert_channel_name">Предупреждения</string>
+    <string name="notif_stopped_title">Android остановил имитацию</string>
+    <string name="notif_stopped_text">Для MockGPS выбран режим батареи «Ограничено». Нажмите, чтобы открыть сведения о приложении и выбрать «Без ограничений».</string>
 
     <!-- joystick overlay -->
     <string name="joystick_run">Бег</string>
@@ -73,6 +76,8 @@
     <string name="map_no_location_permission">Нет разрешения на местоположение: можно имитировать только GPS и сеть</string>
     <string name="map_setup_incomplete_title">Настройка не завершена</string>
     <string name="map_setup_incomplete_body">Нажмите, чтобы увидеть оставшиеся шаги</string>
+    <string name="map_bg_restricted_title">Батарея: режим «Ограничено»</string>
+    <string name="map_bg_restricted_body">Имитация остановится примерно через минуту после выхода из приложения. Нажмите, чтобы изменить.</string>
 
     <!-- sheet: panes and point -->
     <string name="sheet_pane_point">Точка</string>
@@ -175,7 +180,8 @@
     <string name="setup_step4_body">Нужно только если вы используете плавающий джойстик, чтобы двигаться при открытом другом приложении.</string>
     <string name="setup_step4_action">Открыть настройки</string>
     <string name="setup_step5_title">Батарея без ограничений</string>
-    <string name="setup_step5_body">Рекомендуется на Samsung, Xiaomi и Oppo, чтобы система не останавливала имитацию, когда экран долго выключен.</string>
+    <string name="setup_step5_body">Рекомендуется на Samsung, Xiaomi и Oppo. Если для батареи выбран режим «Ограничено» или телефон переводит MockGPS в спящий режим, Android останавливает имитацию примерно через минуту после выхода из приложения или блокировки экрана.</string>
+    <string name="setup_step5_body_restricted">Для MockGPS выбран режим батареи «Ограничено», поэтому Android останавливает имитацию примерно через минуту после выхода из приложения или блокировки экрана. Откройте «Настройки приложения» → «Батарея» и выберите «Без ограничений».</string>
     <string name="setup_step5_action">Открыть настройки батареи</string>
     <string name="setup_quick_title">Быстрая настройка через adb</string>
     <string name="setup_quick_body">Пропустите шаги 2 и 3, если телефон подключён кабелем для отладки:</string>

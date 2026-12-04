@@ -27,6 +27,9 @@
     <string name="notif_route_text">%1$s · %2$s / %3$s</string>
     <string name="notif_action_joystick">จอยสติ๊ก</string>
     <string name="notif_action_hide_joystick">ซ่อนจอยสติ๊ก</string>
+    <string name="notif_alert_channel_name">คำเตือน</string>
+    <string name="notif_stopped_title">Android หยุดการจำลองแล้ว</string>
+    <string name="notif_stopped_text">การใช้แบตเตอรี่ของ MockGPS ตั้งเป็น \"จำกัด\" อยู่ แตะเพื่อเปิดข้อมูลแอป แล้วเลือก \"ไม่จำกัด\"</string>
 
     <!-- joystick overlay -->
     <string name="joystick_run">วิ่ง</string>
@@ -73,6 +76,8 @@
     <string name="map_no_location_permission">ไม่มีสิทธิ์เข้าถึงตำแหน่ง: จำลองได้เฉพาะ GPS และเครือข่าย</string>
     <string name="map_setup_incomplete_title">ตั้งค่ายังไม่เสร็จ</string>
     <string name="map_setup_incomplete_body">แตะเพื่อดูขั้นตอนที่เหลือ</string>
+    <string name="map_bg_restricted_title">การใช้แบตเตอรี่ถูกจำกัด</string>
+    <string name="map_bg_restricted_body">การจำลองจะหยุดประมาณหนึ่งนาทีหลังจากออกจากแอป แตะเพื่อเปลี่ยน</string>
 
     <!-- sheet: panes and point -->
     <string name="sheet_pane_point">จุด</string>
@@ -166,7 +171,8 @@
     <string name="setup_step4_body">ต้องใช้เฉพาะเมื่อคุณใช้จอยสติ๊กลอยเพื่อเคลื่อนที่ขณะเปิดแอปอื่นอยู่</string>
     <string name="setup_step4_action">เปิดการตั้งค่า</string>
     <string name="setup_step5_title">แบตเตอรี่ไม่จำกัด</string>
-    <string name="setup_step5_body">แนะนำสำหรับ Samsung, Xiaomi และ Oppo เพื่อไม่ให้ระบบหยุดการจำลองหลังจากปิดหน้าจอไว้นาน</string>
+    <string name="setup_step5_body">แนะนำสำหรับ Samsung, Xiaomi และ Oppo หากการใช้แบตเตอรี่ตั้งเป็น \"จำกัด\" หรือเครื่องสั่งให้ MockGPS เข้าสู่โหมดสลีป Android จะหยุดการจำลองประมาณหนึ่งนาทีหลังจากออกจากแอปหรือล็อกหน้าจอ</string>
+    <string name="setup_step5_body_restricted">การใช้แบตเตอรี่ของ MockGPS ตั้งเป็น \"จำกัด\" อยู่ Android จึงจะหยุดการจำลองประมาณหนึ่งนาทีหลังจากออกจากแอปหรือล็อกหน้าจอ เปิดการตั้งค่าแอป → แบตเตอรี่ แล้วเลือก \"ไม่จำกัด\"</string>
     <string name="setup_step5_action">เปิดการตั้งค่าแบตเตอรี่</string>
     <string name="setup_quick_title">ตั้งค่าด่วนด้วย adb</string>
     <string name="setup_quick_body">ข้ามขั้นตอนที่ 2 และ 3 ได้เมื่อเชื่อมต่อโทรศัพท์ด้วยสายดีบัก:</string>

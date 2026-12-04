@@ -629,7 +629,18 @@ private fun MapScreen(incoming: MutableStateFlow<String?>, darkMap: Boolean, act
                     )
                     when {
                         status.running -> RunningCard(status, perm.location, onStop = { MockControl.send(ctx, MockService.ACTION_STOP) })
-                        !perm.ready -> SetupBanner(onClick = { onOpen(Screen.SETUP) })
+                        !perm.ready -> WarningBanner(
+                            title = stringResource(R.string.map_setup_incomplete_title),
+                            body = stringResource(R.string.map_setup_incomplete_body),
+                            onClick = { onOpen(Screen.SETUP) },
+                        )
+                    }
+                    if (perm.ready && perm.backgroundRestricted) {
+                        WarningBanner(
+                            title = stringResource(R.string.map_bg_restricted_title),
+                            body = stringResource(R.string.map_bg_restricted_body),
+                            onClick = { ctx.openAppDetails() },
+                        )
                     }
                 }
                 if (results.isNotEmpty()) {
@@ -845,7 +856,7 @@ private fun RunningCard(status: MockStatus, hasLocation: Boolean, onStop: () -> 
 }
 
 @Composable
-private fun SetupBanner(onClick: () -> Unit) {
+private fun WarningBanner(title: String, body: String, onClick: () -> Unit) {
     Card(
         onClick = onClick,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer),
@@ -854,8 +865,8 @@ private fun SetupBanner(onClick: () -> Unit) {
             Icon(Icons.Filled.Warning, null, tint = MaterialTheme.colorScheme.onErrorContainer)
             Spacer(Modifier.width(12.dp))
             Column(Modifier.weight(1f)) {
-                Text(stringResource(R.string.map_setup_incomplete_title), style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
-                Text(stringResource(R.string.map_setup_incomplete_body), style = MaterialTheme.typography.bodySmall)
+                Text(title, style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.SemiBold)
+                Text(body, style = MaterialTheme.typography.bodySmall)
             }
         }
     }

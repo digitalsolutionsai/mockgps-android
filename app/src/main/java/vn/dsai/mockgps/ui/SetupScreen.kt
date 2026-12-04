@@ -116,13 +116,24 @@ fun SetupScreen(onDone: () -> Unit) {
                 onAction = { ctx.openOverlaySettings() },
             )
 
-            Step(
-                n = 5, done = perm.batteryUnrestricted, optional = true,
-                title = stringResource(R.string.setup_step5_title),
-                body = stringResource(R.string.setup_step5_body),
-                action = stringResource(R.string.setup_step5_action),
-                onAction = { ctx.openSafely(Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS), Intent(Settings.ACTION_SETTINGS)) },
-            )
+            // Restricted battery usage stops mocking a minute after leaving the app, so then this step is no longer optional.
+            if (perm.backgroundRestricted) {
+                Step(
+                    n = 5, done = false,
+                    title = stringResource(R.string.setup_step5_title),
+                    body = stringResource(R.string.setup_step5_body_restricted),
+                    action = stringResource(R.string.setup_step3_secondary),
+                    onAction = { ctx.openAppDetails() },
+                )
+            } else {
+                Step(
+                    n = 5, done = perm.batteryUnrestricted, optional = true,
+                    title = stringResource(R.string.setup_step5_title),
+                    body = stringResource(R.string.setup_step5_body),
+                    action = stringResource(R.string.setup_step5_action),
+                    onAction = { ctx.openSafely(Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS), Intent(Settings.ACTION_SETTINGS)) },
+                )
+            }
 
             Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {

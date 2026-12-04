@@ -27,6 +27,9 @@
     <string name="notif_route_text">%1$s · %2$s / %3$s</string>
     <string name="notif_action_joystick">जॉयस्टिक</string>
     <string name="notif_action_hide_joystick">जॉयस्टिक छिपाएं</string>
+    <string name="notif_alert_channel_name">चेतावनियां</string>
+    <string name="notif_stopped_title">Android ने मॉकिंग बंद कर दी</string>
+    <string name="notif_stopped_text">MockGPS के लिए बैटरी इस्तेमाल \"प्रतिबंधित\" पर सेट है। ऐप की जानकारी खोलने के लिए टैप करें और \"अप्रतिबंधित\" चुनें।</string>
 
     <!-- joystick overlay -->
     <string name="joystick_run">दौड़ना</string>
@@ -73,6 +76,8 @@
     <string name="map_no_location_permission">लोकेशन की अनुमति नहीं है: सिर्फ़ GPS और नेटवर्क मॉक किए जा सकते हैं</string>
     <string name="map_setup_incomplete_title">सेटअप अधूरा है</string>
     <string name="map_setup_incomplete_body">बाकी चरण देखने के लिए टैप करें</string>
+    <string name="map_bg_restricted_title">बैटरी इस्तेमाल प्रतिबंधित है</string>
+    <string name="map_bg_restricted_body">ऐप से बाहर निकलने के करीब एक मिनट बाद मॉकिंग बंद हो जाती है। बदलने के लिए टैप करें।</string>
 
     <!-- sheet: panes and point -->
     <string name="sheet_pane_point">पॉइंट</string>
@@ -169,7 +174,8 @@
     <string name="setup_step4_body">यह सिर्फ़ तब ज़रूरी है, जब आप दूसरा ऐप खुला होने पर फ़्लोटिंग जॉयस्टिक से मूव करते हैं।</string>
     <string name="setup_step4_action">सेटिंग खोलें</string>
     <string name="setup_step5_title">बैटरी पर कोई पाबंदी नहीं</string>
-    <string name="setup_step5_body">Samsung, Xiaomi और Oppo पर इसे चालू करने की सलाह दी जाती है, ताकि स्क्रीन काफ़ी देर बंद रहने पर सिस्टम मॉकिंग बंद न कर दे।</string>
+    <string name="setup_step5_body">Samsung, Xiaomi और Oppo पर इसे चालू करने की सलाह दी जाती है। अगर बैटरी इस्तेमाल \"प्रतिबंधित\" पर सेट है या फ़ोन MockGPS को स्लीप में डाल देता है, तो ऐप से बाहर निकलने या स्क्रीन लॉक करने के करीब एक मिनट बाद Android मॉकिंग बंद कर देता है।</string>
+    <string name="setup_step5_body_restricted">MockGPS के लिए बैटरी इस्तेमाल \"प्रतिबंधित\" पर सेट है, इसलिए ऐप से बाहर निकलने या स्क्रीन लॉक करने के करीब एक मिनट बाद Android मॉकिंग बंद कर देता है। ऐप सेटिंग → बैटरी खोलें और \"अप्रतिबंधित\" चुनें।</string>
     <string name="setup_step5_action">बैटरी सेटिंग खोलें</string>
     <string name="setup_quick_title">adb से तुरंत सेटअप</string>
     <string name="setup_quick_body">फ़ोन डीबग केबल से जुड़ा हो, तो चरण 2 और 3 छोड़ सकते हैं:</string>

@@ -20,7 +20,7 @@ Stack: Kotlin, Jetpack Compose (Material 3), MapLibre Native 13 + OpenFreeMap ti
 ```bash
 ./gradlew assembleDebug
 adb install -r app/build/outputs/apk/debug/app-debug.apk
-tools/mockgps setup        # select as mock location app + grant permissions over adb
+tools/mockgps setup        # select as mock location app, grant permissions, lift "Restricted" battery usage
 ```
 
 Release: see [docs/play-store/README.md](docs/play-store/README.md).
