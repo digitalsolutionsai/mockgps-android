@@ -4,10 +4,10 @@
 MockGPS – Mock Location Tool
 
 ## Short description (≤ 80)
-Simulate GPS, routes and joystick moves to test location-based apps. No ads.
+Mock GPS and mock location for app testing: routes, joystick, GPX, adb. No ads.
 
 ## Full description (≤ 4000)
-MockGPS is a mock location tool for Android developers and QA testers. Pick a point, play a route or steer with a joystick, and every app on the device sees that location: GPS, network and the fused location provider from Google Play services all report the same position, so apps don't jump back to your real location.
+MockGPS is a mock location and mock GPS tool for Android developers and QA testers. Pick a point, play a route or steer with a joystick, and every app on the device sees that location: GPS, network and the fused location provider from Google Play services all report the same position, so apps don't jump back to your real location.
 
 POINT
 • Long-press the map, search an address, paste coordinates or a Google Maps link

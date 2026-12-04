@@ -1,13 +1,13 @@
 # Store listing — Tiếng Việt (vi)
 
 ## Tên ứng dụng (≤ 30)
-MockGPS – Giả lập vị trí
+MockGPS – Giả lập vị trí GPS
 
 ## Mô tả ngắn (≤ 80)
-Giả lập GPS, tuyến đường, joystick để test app dùng vị trí. Không quảng cáo.
+Giả lập vị trí GPS, tuyến đường, joystick để kiểm thử app. Không quảng cáo.
 
 ## Mô tả đầy đủ (≤ 4000)
-MockGPS là công cụ giả lập vị trí cho developer và tester Android. Chọn một điểm, chạy theo tuyến hoặc điều khiển bằng joystick, mọi ứng dụng trên máy đều thấy vị trí đó: GPS, mạng và nguồn fused của Google Play services cùng báo một vị trí, nên ứng dụng không bị nhảy về vị trí thật.
+MockGPS là công cụ giả lập vị trí và GPS cho developer và tester Android. Chọn một điểm, chạy theo tuyến hoặc điều khiển bằng joystick, mọi ứng dụng trên máy đều thấy vị trí đó: GPS, mạng và nguồn fused của Google Play services cùng báo một vị trí, nên ứng dụng không bị nhảy về vị trí thật.
 
 ĐIỂM
 • Nhấn giữ trên bản đồ, tìm địa chỉ, dán tọa độ hoặc link Google Maps
