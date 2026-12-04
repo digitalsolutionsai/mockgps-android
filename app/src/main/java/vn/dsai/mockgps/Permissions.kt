@@ -1,6 +1,7 @@
 package vn.dsai.mockgps
 
 import android.Manifest
+import android.app.ActivityManager
 import android.app.AppOpsManager
 import android.content.Context
 import android.content.pm.PackageManager
@@ -20,6 +21,14 @@ object Permissions {
         Build.VERSION.SDK_INT < 33 || granted(ctx, Manifest.permission.POST_NOTIFICATIONS)
 
     fun canOverlay(ctx: Context): Boolean = Settings.canDrawOverlays(ctx)
+
+    /**
+     * True when battery usage for this app is set to Restricted, by the user or by the phone itself
+     * (Samsung puts unused apps to sleep this way). Android then stops the service about a minute
+     * after the app leaves the screen, whatever Doze or battery saver are doing.
+     */
+    fun isBackgroundRestricted(ctx: Context): Boolean =
+        Build.VERSION.SDK_INT >= 28 && ctx.getSystemService(ActivityManager::class.java).isBackgroundRestricted
 
     /** True once this app is chosen under Developer options → "Select mock location app". */
     fun isMockApp(ctx: Context): Boolean = runCatching {

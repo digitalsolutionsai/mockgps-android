@@ -27,6 +27,9 @@
     <string name="notif_route_text">%1$s · %2$s / %3$s</string>
     <string name="notif_action_joystick">Joystick</string>
     <string name="notif_action_hide_joystick">Joystick\'i gizle</string>
+    <string name="notif_alert_channel_name">Uyarılar</string>
+    <string name="notif_stopped_title">Android simülasyonu durdurdu</string>
+    <string name="notif_stopped_text">MockGPS\'in pil kullanımı \"Kısıtlanmış\" olarak ayarlı. Uygulama bilgilerini açmak için dokunun ve \"Kısıtlanmamış\" seçeneğini seçin.</string>
 
     <!-- joystick overlay -->
     <string name="joystick_run">Koşu</string>
@@ -73,6 +76,8 @@
     <string name="map_no_location_permission">Konum izni eksik: yalnızca GPS ve ağ simüle edilebilir</string>
     <string name="map_setup_incomplete_title">Kurulum tamamlanmadı</string>
     <string name="map_setup_incomplete_body">Kalan adımları görmek için dokunun</string>
+    <string name="map_bg_restricted_title">Pil kullanımı kısıtlanmış</string>
+    <string name="map_bg_restricted_body">Uygulamadan çıktıktan yaklaşık bir dakika sonra simülasyon durur. Değiştirmek için dokunun.</string>
 
     <!-- sheet: panes and point -->
     <string name="sheet_pane_point">Nokta</string>
@@ -169,7 +174,8 @@
     <string name="setup_step4_body">Yalnızca başka bir uygulama açıkken hareket etmek için yüzen joystick kullanıyorsanız gerekir.</string>
     <string name="setup_step4_action">Ayarları aç</string>
     <string name="setup_step5_title">Kısıtlanmamış pil</string>
-    <string name="setup_step5_body">Ekran uzun süre kapalı kaldığında sistemin simülasyonu durdurmaması için Samsung, Xiaomi ve Oppo cihazlarda önerilir.</string>
+    <string name="setup_step5_body">Samsung, Xiaomi ve Oppo cihazlarda önerilir. Pil kullanımı \"Kısıtlanmış\" olarak ayarlıysa veya telefon MockGPS\'i uyku moduna alırsa, Android uygulamadan çıktıktan ya da ekranı kilitledikten yaklaşık bir dakika sonra simülasyonu durdurur.</string>
+    <string name="setup_step5_body_restricted">MockGPS\'in pil kullanımı \"Kısıtlanmış\" olarak ayarlı, bu yüzden Android uygulamadan çıktıktan ya da ekranı kilitledikten yaklaşık bir dakika sonra simülasyonu durdurur. Uygulama ayarları → Pil bölümünü açın ve \"Kısıtlanmamış\" seçeneğini seçin.</string>
     <string name="setup_step5_action">Pil ayarlarını aç</string>
     <string name="setup_quick_title">adb ile hızlı kurulum</string>
     <string name="setup_quick_body">Telefon hata ayıklama kablosuyla bağlıyken 2. ve 3. adımları atlayın:</string>

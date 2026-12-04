@@ -27,6 +27,9 @@
     <string name="notif_route_text">%1$s · %2$s / %3$s</string>
     <string name="notif_action_joystick">Joystick</string>
     <string name="notif_action_hide_joystick">Ẩn joystick</string>
+    <string name="notif_alert_channel_name">Cảnh báo</string>
+    <string name="notif_stopped_title">Android đã dừng giả lập</string>
+    <string name="notif_stopped_text">Pin của MockGPS đang đặt là Bị hạn chế. Chạm để mở Thông tin ứng dụng và chọn Không hạn chế.</string>
 
     <!-- joystick overlay -->
     <string name="joystick_run">Chạy</string>
@@ -73,6 +76,8 @@
     <string name="map_no_location_permission">Chưa có quyền vị trí: chỉ giả được GPS và mạng</string>
     <string name="map_setup_incomplete_title">Chưa thiết lập xong</string>
     <string name="map_setup_incomplete_body">Chạm để xem các bước còn lại</string>
+    <string name="map_bg_restricted_title">Pin đang bị hạn chế</string>
+    <string name="map_bg_restricted_body">Giả lập sẽ dừng khoảng một phút sau khi bạn rời ứng dụng. Chạm để thay đổi.</string>
 
     <!-- sheet: panes and point -->
     <string name="sheet_pane_point">Điểm</string>
@@ -166,7 +171,8 @@
     <string name="setup_step4_body">Chỉ cần nếu bạn dùng joystick nổi để di chuyển khi đang mở ứng dụng khác.</string>
     <string name="setup_step4_action">Mở cài đặt</string>
     <string name="setup_step5_title">Không giới hạn pin</string>
-    <string name="setup_step5_body">Nên bật trên Samsung, Xiaomi, Oppo để hệ thống không dừng giả lập khi tắt màn hình lâu.</string>
+    <string name="setup_step5_body">Nên bật trên Samsung, Xiaomi, Oppo. Nếu pin của MockGPS bị đặt là Bị hạn chế, hoặc máy cho MockGPS vào chế độ ngủ, Android sẽ dừng giả lập khoảng một phút sau khi bạn rời ứng dụng hoặc khóa màn hình.</string>
+    <string name="setup_step5_body_restricted">Pin của MockGPS đang đặt là Bị hạn chế, nên Android sẽ dừng giả lập khoảng một phút sau khi bạn rời ứng dụng hoặc khóa màn hình. Mở Cài đặt ứng dụng → Pin và chọn Không hạn chế.</string>
     <string name="setup_step5_action">Mở cài đặt pin</string>
     <string name="setup_quick_title">Thiết lập nhanh bằng adb</string>
     <string name="setup_quick_body">Bỏ qua bước 2 và 3 khi máy đang cắm cáp debug:</string>

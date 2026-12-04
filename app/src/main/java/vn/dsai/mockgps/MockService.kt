@@ -9,11 +9,13 @@ import android.content.Intent
 import android.content.pm.ServiceInfo
 import android.location.Location
 import android.location.LocationManager
+import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.os.IBinder
 import android.os.PowerManager
 import android.os.SystemClock
+import android.provider.Settings
 import android.util.Log
 import android.widget.Toast
 import androidx.core.app.NotificationCompat
@@ -42,7 +44,9 @@ import kotlin.math.roundToInt
 class MockService : Service() {
     companion object {
         const val CHANNEL_ID = "mock"
+        const val ALERT_CHANNEL_ID = "alerts"
         private const val NOTIF_ID = 1
+        private const val ALERT_NOTIF_ID = 2
         private const val TAG = "MockGPS"
 
         const val ACTION_POINT = "vn.dsai.mockgps.POINT"
@@ -121,7 +125,13 @@ class MockService : Service() {
     }
 
     override fun onDestroy() {
-        if (injecting) injector.stop()
+        // Still injecting means shutdown() never ran: Android stopped the service on its own.
+        if (injecting) {
+            injector.stop()
+            (current ?: base)?.let { prefs.lastPoint = it }
+            getSystemService(NotificationManager::class.java).cancel(NOTIF_ID)
+            if (Permissions.isBackgroundRestricted(this)) notifyStoppedByBattery()
+        }
         injecting = false
         hideJoystick()
         wakeLock?.takeIf { it.isHeld }?.release()
@@ -247,6 +257,7 @@ class MockService : Service() {
         jitterOn = prefs.jitter
         injector.start(prefs.mockGps, prefs.mockNetwork, prefs.mockFused)
         injecting = true
+        getSystemService(NotificationManager::class.java).cancel(ALERT_NOTIF_ID)
         wakeLock = getSystemService(PowerManager::class.java)
             .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "MockGPS:inject")
             .apply { setReferenceCounted(false); acquire(6 * 60 * 60 * 1000L) }
@@ -468,6 +479,26 @@ class MockService : Service() {
             b.addAction(0, getString(R.string.common_stop), action(ACTION_STOP, 3))
         }
         return b.build()
+    }
+
+    /** Tells the user why mocking ended by itself; tapping opens App info, where battery usage is changed. */
+    private fun notifyStoppedByBattery() {
+        val appInfo = PendingIntent.getActivity(
+            this, 4,
+            Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", packageName, null))
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK),
+            PendingIntent.FLAG_IMMUTABLE,
+        )
+        val text = getString(R.string.notif_stopped_text)
+        val n = NotificationCompat.Builder(this, ALERT_CHANNEL_ID)
+            .setSmallIcon(R.drawable.ic_stat_mock)
+            .setContentTitle(getString(R.string.notif_stopped_title))
+            .setContentText(text)
+            .setStyle(NotificationCompat.BigTextStyle().bigText(text))
+            .setContentIntent(appInfo)
+            .setAutoCancel(true)
+            .build()
+        getSystemService(NotificationManager::class.java).notify(ALERT_NOTIF_ID, n)
     }
 
     private fun action(action: String, req: Int): PendingIntent = PendingIntent.getService(

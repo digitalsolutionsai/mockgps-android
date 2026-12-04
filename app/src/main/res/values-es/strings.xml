@@ -27,6 +27,9 @@
     <string name="notif_route_text">%1$s · %2$s / %3$s</string>
     <string name="notif_action_joystick">Joystick</string>
     <string name="notif_action_hide_joystick">Ocultar joystick</string>
+    <string name="notif_alert_channel_name">Advertencias</string>
+    <string name="notif_stopped_title">Android detuvo la simulación</string>
+    <string name="notif_stopped_text">El uso de batería de MockGPS está en \"Restringido\". Toca para abrir la información de la app y elige \"Sin restricciones\".</string>
 
     <!-- joystick overlay -->
     <string name="joystick_run">Correr</string>
@@ -73,6 +76,8 @@
     <string name="map_no_location_permission">Falta el permiso de ubicación: solo se pueden simular GPS y red</string>
     <string name="map_setup_incomplete_title">Configuración inicial incompleta</string>
     <string name="map_setup_incomplete_body">Toca para ver los pasos que faltan</string>
+    <string name="map_bg_restricted_title">Uso de batería restringido</string>
+    <string name="map_bg_restricted_body">La simulación se detiene alrededor de un minuto después de salir de la app. Toca para cambiarlo.</string>
 
     <!-- sheet: panes and point -->
     <string name="sheet_pane_point">Punto</string>
@@ -172,7 +177,8 @@
     <string name="setup_step4_body">Solo es necesario si usas el joystick flotante para moverte con otra app abierta.</string>
     <string name="setup_step4_action">Abrir ajustes</string>
     <string name="setup_step5_title">Batería sin restricciones</string>
-    <string name="setup_step5_body">Recomendado en Samsung, Xiaomi y Oppo para que el sistema no detenga la simulación tras mucho tiempo con la pantalla apagada.</string>
+    <string name="setup_step5_body">Recomendado en Samsung, Xiaomi y Oppo. Si el uso de batería está en \"Restringido\" o el teléfono pone MockGPS en suspensión, Android detiene la simulación alrededor de un minuto después de salir de la app o bloquear la pantalla.</string>
+    <string name="setup_step5_body_restricted">El uso de batería de MockGPS está en \"Restringido\", así que Android detiene la simulación alrededor de un minuto después de salir de la app o bloquear la pantalla. Abre Ajustes de la app → Batería y elige \"Sin restricciones\".</string>
     <string name="setup_step5_action">Abrir ajustes de batería</string>
     <string name="setup_quick_title">Configuración rápida con adb</string>
     <string name="setup_quick_body">Omite los pasos 2 y 3 si el teléfono está conectado con un cable de depuración:</string>

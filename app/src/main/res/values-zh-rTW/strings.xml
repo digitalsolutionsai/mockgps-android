@@ -27,6 +27,9 @@
     <string name="notif_route_text">%1$s · %2$s / %3$s</string>
     <string name="notif_action_joystick">搖桿</string>
     <string name="notif_action_hide_joystick">隱藏搖桿</string>
+    <string name="notif_alert_channel_name">警告</string>
+    <string name="notif_stopped_title">Android 已停止模擬</string>
+    <string name="notif_stopped_text">MockGPS 的電池用量設為「受限制」。輕觸即可開啟應用程式資訊，然後選擇「不受限制」。</string>
 
     <!-- joystick overlay -->
     <string name="joystick_run">跑步</string>
@@ -73,6 +76,8 @@
     <string name="map_no_location_permission">缺少位置資訊權限：只能模擬 GPS 和網路</string>
     <string name="map_setup_incomplete_title">尚未完成設定</string>
     <string name="map_setup_incomplete_body">輕觸即可查看剩餘步驟</string>
+    <string name="map_bg_restricted_title">電池用量受限制</string>
+    <string name="map_bg_restricted_body">離開應用程式約一分鐘後，模擬就會停止。輕觸即可變更。</string>
 
     <!-- sheet: panes and point -->
     <string name="sheet_pane_point">地點</string>
@@ -166,7 +171,8 @@
     <string name="setup_step4_body">只有在開啟其他應用程式的同時要使用懸浮搖桿移動，才需要這項設定。</string>
     <string name="setup_step4_action">開啟設定</string>
     <string name="setup_step5_title">電池無限制</string>
-    <string name="setup_step5_body">建議在三星、小米和 OPPO 裝置上開啟，避免螢幕長時間關閉後系統停止模擬。</string>
+    <string name="setup_step5_body">建議在三星、小米和 OPPO 裝置上開啟。如果電池用量設為「受限制」，或手機讓 MockGPS 進入休眠，Android 會在你離開應用程式或鎖定螢幕約一分鐘後停止模擬。</string>
+    <string name="setup_step5_body_restricted">MockGPS 的電池用量設為「受限制」，因此 Android 會在你離開應用程式或鎖定螢幕約一分鐘後停止模擬。請開啟應用程式設定 → 電池，然後選擇「不受限制」。</string>
     <string name="setup_step5_action">開啟電池設定</string>
     <string name="setup_quick_title">使用 adb 快速設定</string>
     <string name="setup_quick_body">手機透過偵錯傳輸線連接電腦時，可以略過第 2 步和第 3 步：</string>

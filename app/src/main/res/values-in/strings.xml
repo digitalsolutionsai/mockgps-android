@@ -27,6 +27,9 @@
     <string name="notif_route_text">%1$s · %2$s / %3$s</string>
     <string name="notif_action_joystick">Joystick</string>
     <string name="notif_action_hide_joystick">Sembunyikan joystick</string>
+    <string name="notif_alert_channel_name">Peringatan</string>
+    <string name="notif_stopped_title">Android menghentikan simulasi</string>
+    <string name="notif_stopped_text">Penggunaan baterai MockGPS disetel ke \"Dibatasi\". Ketuk untuk membuka info aplikasi, lalu pilih \"Tidak dibatasi\".</string>
 
     <!-- joystick overlay -->
     <string name="joystick_run">Berlari</string>
@@ -73,6 +76,8 @@
     <string name="map_no_location_permission">Izin lokasi belum diberikan: hanya GPS dan jaringan yang dapat disimulasikan</string>
     <string name="map_setup_incomplete_title">Penyiapan belum selesai</string>
     <string name="map_setup_incomplete_body">Ketuk untuk melihat langkah yang tersisa</string>
+    <string name="map_bg_restricted_title">Penggunaan baterai dibatasi</string>
+    <string name="map_bg_restricted_body">Simulasi berhenti sekitar satu menit setelah Anda keluar dari aplikasi. Ketuk untuk mengubahnya.</string>
 
     <!-- sheet: panes and point -->
     <string name="sheet_pane_point">Titik</string>
@@ -166,7 +171,8 @@
     <string name="setup_step4_body">Hanya diperlukan jika Anda memakai joystick mengambang untuk bergerak saat aplikasi lain terbuka.</string>
     <string name="setup_step4_action">Buka pengaturan</string>
     <string name="setup_step5_title">Baterai tanpa batasan</string>
-    <string name="setup_step5_body">Disarankan di Samsung, Xiaomi, dan Oppo agar sistem tidak menghentikan simulasi setelah layar mati dalam waktu lama.</string>
+    <string name="setup_step5_body">Disarankan di Samsung, Xiaomi, dan Oppo. Jika penggunaan baterai disetel ke \"Dibatasi\" atau ponsel menidurkan MockGPS, Android menghentikan simulasi sekitar satu menit setelah Anda keluar dari aplikasi atau mengunci layar.</string>
+    <string name="setup_step5_body_restricted">Penggunaan baterai MockGPS disetel ke \"Dibatasi\", sehingga Android menghentikan simulasi sekitar satu menit setelah Anda keluar dari aplikasi atau mengunci layar. Buka Pengaturan aplikasi → Baterai, lalu pilih \"Tidak dibatasi\".</string>
     <string name="setup_step5_action">Buka pengaturan baterai</string>
     <string name="setup_quick_title">Penyiapan cepat dengan adb</string>
     <string name="setup_quick_body">Lewati langkah 2 dan 3 jika ponsel terhubung dengan kabel debug:</string>

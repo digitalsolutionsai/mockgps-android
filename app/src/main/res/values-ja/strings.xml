@@ -27,6 +27,9 @@
     <string name="notif_route_text">%1$s · %2$s / %3$s</string>
     <string name="notif_action_joystick">ジョイスティック</string>
     <string name="notif_action_hide_joystick">ジョイスティックを隠す</string>
+    <string name="notif_alert_channel_name">警告</string>
+    <string name="notif_stopped_title">Androidがモックを停止しました</string>
+    <string name="notif_stopped_text">MockGPSのバッテリー使用量が「制限」に設定されています。タップしてアプリ情報を開き、「制限なし」を選んでください。</string>
 
     <!-- joystick overlay -->
     <string name="joystick_run">ランニング</string>
@@ -73,6 +76,8 @@
     <string name="map_no_location_permission">位置情報の権限がありません。モックできるのはGPSとネットワークのみです</string>
     <string name="map_setup_incomplete_title">セットアップが未完了です</string>
     <string name="map_setup_incomplete_body">タップして残りの手順を確認</string>
+    <string name="map_bg_restricted_title">バッテリー使用量が制限されています</string>
+    <string name="map_bg_restricted_body">アプリを離れてから約1分でモックが停止します。タップして変更してください。</string>
 
     <!-- sheet: panes and point -->
     <string name="sheet_pane_point">地点</string>
@@ -166,7 +171,8 @@
     <string name="setup_step4_body">他のアプリを開いたままフローティングジョイスティックで移動する場合にのみ必要です。</string>
     <string name="setup_step4_action">設定を開く</string>
     <string name="setup_step5_title">バッテリーを制限しない</string>
-    <string name="setup_step5_body">画面を長時間オフにしてもシステムにモックを停止されないよう、Samsung、Xiaomi、OPPOでの設定をおすすめします。</string>
+    <string name="setup_step5_body">Samsung、Xiaomi、OPPOでの設定をおすすめします。バッテリー使用量が「制限」になっているか、端末がMockGPSをスリープさせると、アプリを離れるか画面をロックしてから約1分でAndroidがモックを停止します。</string>
+    <string name="setup_step5_body_restricted">MockGPSのバッテリー使用量が「制限」に設定されているため、アプリを離れるか画面をロックしてから約1分でAndroidがモックを停止します。アプリの設定 → バッテリーを開き、「制限なし」を選んでください。</string>
     <string name="setup_step5_action">バッテリー設定を開く</string>
     <string name="setup_quick_title">adbでクイックセットアップ</string>
     <string name="setup_quick_body">デバッグ用ケーブルで接続している場合は、手順2と3を省略できます：</string>

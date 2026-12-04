@@ -9,8 +9,11 @@ class MockGpsApp : Application() {
     override fun onCreate() {
         super.onCreate()
         MapLibre.getInstance(this)
-        getSystemService(NotificationManager::class.java).createNotificationChannel(
-            NotificationChannel(MockService.CHANNEL_ID, getString(R.string.notif_channel_name), NotificationManager.IMPORTANCE_LOW),
+        getSystemService(NotificationManager::class.java).createNotificationChannels(
+            listOf(
+                NotificationChannel(MockService.CHANNEL_ID, getString(R.string.notif_channel_name), NotificationManager.IMPORTANCE_LOW),
+                NotificationChannel(MockService.ALERT_CHANNEL_ID, getString(R.string.notif_alert_channel_name), NotificationManager.IMPORTANCE_DEFAULT),
+            ),
         )
     }
 }

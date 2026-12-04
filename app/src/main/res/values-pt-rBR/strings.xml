@@ -27,6 +27,9 @@
     <string name="notif_route_text">%1$s · %2$s / %3$s</string>
     <string name="notif_action_joystick">Joystick</string>
     <string name="notif_action_hide_joystick">Ocultar joystick</string>
+    <string name="notif_alert_channel_name">Avisos</string>
+    <string name="notif_stopped_title">O Android interrompeu a simulação</string>
+    <string name="notif_stopped_text">O uso da bateria do MockGPS está como \"Restrito\". Toque para abrir as informações do app e escolha \"Sem restrições\".</string>
 
     <!-- joystick overlay -->
     <string name="joystick_run">Correr</string>
@@ -73,6 +76,8 @@
     <string name="map_no_location_permission">Falta a permissão de localização: só é possível simular GPS e rede</string>
     <string name="map_setup_incomplete_title">Configuração incompleta</string>
     <string name="map_setup_incomplete_body">Toque para ver as etapas restantes</string>
+    <string name="map_bg_restricted_title">Uso da bateria restrito</string>
+    <string name="map_bg_restricted_body">A simulação para cerca de um minuto depois que você sai do app. Toque para mudar.</string>
 
     <!-- sheet: panes and point -->
     <string name="sheet_pane_point">Ponto</string>
@@ -172,7 +177,8 @@
     <string name="setup_step4_body">Necessário apenas se você usa o joystick flutuante para se mover com outro app aberto.</string>
     <string name="setup_step4_action">Abrir configurações</string>
     <string name="setup_step5_title">Bateria sem restrições</string>
-    <string name="setup_step5_body">Recomendado em Samsung, Xiaomi e Oppo para que o sistema não interrompa a simulação depois de muito tempo com a tela desligada.</string>
+    <string name="setup_step5_body">Recomendado em Samsung, Xiaomi e Oppo. Se o uso da bateria estiver como \"Restrito\" ou o celular colocar o MockGPS em suspensão, o Android interrompe a simulação cerca de um minuto depois que você sai do app ou bloqueia a tela.</string>
+    <string name="setup_step5_body_restricted">O uso da bateria do MockGPS está como \"Restrito\", então o Android interrompe a simulação cerca de um minuto depois que você sai do app ou bloqueia a tela. Abra Configurações do app → Bateria e escolha \"Sem restrições\".</string>
     <string name="setup_step5_action">Abrir configurações da bateria</string>
     <string name="setup_quick_title">Configuração rápida com adb</string>
     <string name="setup_quick_body">Pule as etapas 2 e 3 quando o telefone estiver conectado por um cabo de depuração:</string>

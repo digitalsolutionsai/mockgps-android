@@ -29,6 +29,9 @@
     <string name="notif_route_text">%1$s · %2$s / %3$s</string>
     <string name="notif_action_joystick">Joystick</string>
     <string name="notif_action_hide_joystick">Hide joystick</string>
+    <string name="notif_alert_channel_name">Warnings</string>
+    <string name="notif_stopped_title">Android stopped mocking</string>
+    <string name="notif_stopped_text">Battery usage for MockGPS is set to Restricted. Tap to open App info and choose Unrestricted.</string>
 
     <!-- joystick overlay -->
     <string name="joystick_run">Running</string>
@@ -75,6 +78,8 @@
     <string name="map_no_location_permission">Location permission missing: only GPS and network can be mocked</string>
     <string name="map_setup_incomplete_title">Setup incomplete</string>
     <string name="map_setup_incomplete_body">Tap to see the remaining steps</string>
+    <string name="map_bg_restricted_title">Battery usage is Restricted</string>
+    <string name="map_bg_restricted_body">Mocking stops about a minute after you leave the app. Tap to change it.</string>
 
     <!-- sheet: panes and point -->
     <string name="sheet_pane_point">Point</string>
@@ -171,7 +176,8 @@
     <string name="setup_step4_body">Only needed if you use the floating joystick to move while another app is open.</string>
     <string name="setup_step4_action">Open settings</string>
     <string name="setup_step5_title">Unrestricted battery</string>
-    <string name="setup_step5_body">Recommended on Samsung, Xiaomi and Oppo so the system doesn\'t stop mocking after the screen has been off for a long time.</string>
+    <string name="setup_step5_body">Recommended on Samsung, Xiaomi and Oppo. If battery usage is set to Restricted, or the phone puts MockGPS to sleep, Android stops mocking about a minute after you leave the app or lock the screen.</string>
+    <string name="setup_step5_body_restricted">Battery usage for MockGPS is set to Restricted, so Android stops mocking about a minute after you leave the app or lock the screen. Open App settings → Battery and choose Unrestricted.</string>
     <string name="setup_step5_action">Open battery settings</string>
     <string name="setup_quick_title">Quick setup with adb</string>
     <string name="setup_quick_body">Skip steps 2 and 3 when the phone is connected with a debug cable:</string>

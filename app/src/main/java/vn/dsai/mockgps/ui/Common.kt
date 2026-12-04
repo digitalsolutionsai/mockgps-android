@@ -41,6 +41,7 @@ data class PermState(
     val notifications: Boolean,
     val overlay: Boolean,
     val batteryUnrestricted: Boolean,
+    val backgroundRestricted: Boolean,
 ) {
     val ready get() = mockApp && location
 
@@ -52,6 +53,7 @@ data class PermState(
             notifications = Permissions.hasNotifications(ctx),
             overlay = Permissions.canOverlay(ctx),
             batteryUnrestricted = ctx.getSystemService(PowerManager::class.java).isIgnoringBatteryOptimizations(ctx.packageName),
+            backgroundRestricted = Permissions.isBackgroundRestricted(ctx),
         )
     }
 }

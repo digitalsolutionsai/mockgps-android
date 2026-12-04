@@ -27,6 +27,9 @@
     <string name="notif_route_text">%1$s · %2$s / %3$s</string>
     <string name="notif_action_joystick">Joystick</string>
     <string name="notif_action_hide_joystick">Joystick ausblenden</string>
+    <string name="notif_alert_channel_name">Warnungen</string>
+    <string name="notif_stopped_title">Android hat die Simulation beendet</string>
+    <string name="notif_stopped_text">Die Akkunutzung von MockGPS ist auf \"Eingeschränkt\" gesetzt. Tippe, um die App-Info zu öffnen, und wähle \"Nicht eingeschränkt\".</string>
 
     <!-- joystick overlay -->
     <string name="joystick_run">Rennen</string>
@@ -73,6 +76,8 @@
     <string name="map_no_location_permission">Standortberechtigung fehlt: Nur GPS und Netzwerk können simuliert werden</string>
     <string name="map_setup_incomplete_title">Einrichtung unvollständig</string>
     <string name="map_setup_incomplete_body">Tippen, um die restlichen Schritte zu sehen</string>
+    <string name="map_bg_restricted_title">Akkunutzung eingeschränkt</string>
+    <string name="map_bg_restricted_body">Die Simulation endet etwa eine Minute, nachdem du die App verlässt. Tippen, um das zu ändern.</string>
 
     <!-- sheet: panes and point -->
     <string name="sheet_pane_point">Punkt</string>
@@ -169,7 +174,8 @@
     <string name="setup_step4_body">Nur nötig, wenn du den schwebenden Joystick nutzt, um dich zu bewegen, während eine andere App geöffnet ist.</string>
     <string name="setup_step4_action">Einstellungen öffnen</string>
     <string name="setup_step5_title">Akku uneingeschränkt</string>
-    <string name="setup_step5_body">Empfohlen bei Samsung, Xiaomi und Oppo, damit das System die Simulation nicht beendet, wenn der Bildschirm lange aus ist.</string>
+    <string name="setup_step5_body">Empfohlen bei Samsung, Xiaomi und Oppo. Ist die Akkunutzung auf \"Eingeschränkt\" gesetzt oder schickt das Smartphone MockGPS in den Ruhezustand, beendet Android die Simulation etwa eine Minute, nachdem du die App verlässt oder den Bildschirm sperrst.</string>
+    <string name="setup_step5_body_restricted">Die Akkunutzung von MockGPS ist auf \"Eingeschränkt\" gesetzt. Deshalb beendet Android die Simulation etwa eine Minute, nachdem du die App verlässt oder den Bildschirm sperrst. Öffne App-Einstellungen → Akku und wähle \"Nicht eingeschränkt\".</string>
     <string name="setup_step5_action">Akkueinstellungen öffnen</string>
     <string name="setup_quick_title">Schnelleinrichtung mit adb</string>
     <string name="setup_quick_body">Überspringe Schritt 2 und 3, wenn das Handy per Debug-Kabel verbunden ist:</string>
